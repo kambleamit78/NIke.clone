@@ -1,0 +1,191 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: 'Inder', sans-serif;
+    font-weight: 400;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+/* Main Container */
+.main {
+    height: 100vh;
+    width: 100%;
+}
+
+/* Navigation Bar */
+.nav {
+    height: 110px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-part-1 {
+    display: flex;
+    align-items: center;
+}
+
+.nav img {
+    height: 80px;
+    width: auto;
+    margin-right: 60px;
+    cursor: pointer;
+}
+
+.nav-part-1 ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.nav-part-1 ul li {
+    margin-right: 40px;
+    font-size: 19px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.nav-part-1 ul li:hover {
+    color: #ff3c00;
+}
+
+.nav-part-2 i {
+    margin-right: 30px;
+    font-size: 21px;
+    cursor: pointer;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.nav-part-2 i:hover {
+    color: #ff3c00;
+    transform: scale(1.1);
+}
+
+/* Content Section */
+.content {
+    height: calc(100% - 110px);
+    width: 100%;
+    display: flex;
+}
+
+/* Left Side */
+.content-left {
+    width: 40%;
+    padding: 80px 100px;
+}
+
+.content-left h5 {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.content-left h1 {
+    font-size: 55px;
+    text-transform: uppercase;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+.content-left p {
+    font-size: 18px;
+    color: #333;
+    width: 85%;
+    margin-bottom: 30px;
+}
+
+/* Shop Button */
+.btn {
+    background: linear-gradient(135deg, #ff3c00, #ff9900);
+    color: #fff;
+    font-size: 16px;
+    padding: 14px 45px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #e83e00, #cc7700);
+    transform: translateY(-2px);
+}
+
+/* Right Side Product Scroll */
+.content-right {
+    width: 60%;
+    padding: 110px 100px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+}
+
+.content-right::-webkit-scrollbar {
+    display: none;
+}
+
+/* Product Cards */
+.product {
+    height: 400px;
+    width: 250px;
+    background: #fff;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    text-align: left;
+    padding: 20px;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.product img {
+    height: 180px;
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.product h4 {
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.catagory, .color, .prise {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.prise {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 10px;
+}
